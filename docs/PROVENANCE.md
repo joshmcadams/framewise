@@ -132,6 +132,8 @@ in this pass.
 
 ## 5. Open decisions — for the repository owner
 
+The December [licensing and product brief](PRODUCT_DIRECTION.md) considers company use, toolkit distribution and a product-demo experiment.
+
 These are **not** engineering decisions and were deliberately left untouched:
 
 1. **Whether the Remotion License permits what `spring.ts` does**, and under what
